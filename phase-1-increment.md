@@ -23,9 +23,14 @@ Implementation:
 ![proj login css](https://user-images.githubusercontent.com/61641286/75740659-e8ae2780-5ccd-11ea-880d-b27d8830f380.JPG)
  
 5)	Created a chat dialog flow and added a service module.
+
+![proj chat html](https://user-images.githubusercontent.com/61641286/75740984-ca94f700-5cce-11ea-97e1-26c9e8b7a8db.JPG)
+![proj chatcomponent](https://user-images.githubusercontent.com/61641286/75740985-ca94f700-5cce-11ea-9802-bb7b650afc32.JPG)
+![proj chatservice](https://user-images.githubusercontent.com/61641286/75740987-cb2d8d80-5cce-11ea-910c-e11108e4c48b.JPG)
+
 6)	Added styling for the chat.
  
- 
+ ![proj chatcss](https://user-images.githubusercontent.com/61641286/75740986-cb2d8d80-5cce-11ea-8ef5-74297d0740ab.JPG)
 
 
  
