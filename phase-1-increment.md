@@ -43,10 +43,13 @@ Design:
 ![proj design login1](https://user-images.githubusercontent.com/61641286/75740704-08dde680-5cce-11ea-8ad3-03e56f7f0847.JPG)
 
 2)	If the user doesn’t have an account, click register to create one.
+![image](https://user-images.githubusercontent.com/61641286/75741576-a5a18380-5cd0-11ea-89fa-7ed0e04a4369.png)
+
 
 3)	Login and register validations are done.
 ![proj design login](https://user-images.githubusercontent.com/61641286/75740702-08dde680-5cce-11ea-9f20-c01ca69db90a.JPG)
- 
+ ![image](https://user-images.githubusercontent.com/61641286/75741589-ae925500-5cd0-11ea-9afa-bf6e4bf64739.png)
+
 4)	On creating a account and giving login credentials, it will direct you to knowledgebot page.
 ![proj design chat](https://user-images.githubusercontent.com/61641286/75740700-08dde680-5cce-11ea-84e4-14812b9e0d94.JPG)
  
