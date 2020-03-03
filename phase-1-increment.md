@@ -7,16 +7,20 @@ Features:
  
 Implementation:
 1)	Created angular routing and also created components.
+
+![project route](https://user-images.githubusercontent.com/61641286/75740610-c4524b00-5ccd-11ea-8283-adda812be047.JPG)
+
  
 2)	Created login & register pages validations.
  
+![proj login html](https://user-images.githubusercontent.com/61641286/75740660-e8ae2780-5ccd-11ea-83c4-ccf3d6225a96.JPG)
 
 
 3)	Added routing modules and defined the routes.
  
 
-
 4)	Added styling for the pages.
+![proj login css](https://user-images.githubusercontent.com/61641286/75740659-e8ae2780-5ccd-11ea-880d-b27d8830f380.JPG)
  
 5)	Created a chat dialog flow and added a service module.
 6)	Added styling for the chat.
@@ -29,15 +33,20 @@ Implementation:
 
 Design:
 1)	Login page will be displayed as default.
+![proj design login1](https://user-images.githubusercontent.com/61641286/75740704-08dde680-5cce-11ea-8ad3-03e56f7f0847.JPG)
 
- 
 2)	If the user doesn’t have an account, click register to create one.
 
 3)	Login and register validations are done.
+![proj design login](https://user-images.githubusercontent.com/61641286/75740702-08dde680-5cce-11ea-9f20-c01ca69db90a.JPG)
  
 4)	On creating a account and giving login credentials, it will direct you to knowledgebot page.
+![proj design chat](https://user-images.githubusercontent.com/61641286/75740700-08dde680-5cce-11ea-84e4-14812b9e0d94.JPG)
  
 5)	Messages are passed using send message and will be getting the responsive data.
+![proj design msg](https://user-images.githubusercontent.com/61641286/75740705-09767d00-5cce-11ea-8f43-2312d2315ea5.JPG)
+
+
  
 Backend:
 
