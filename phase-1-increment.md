@@ -15,6 +15,7 @@ Implementation:
  
 ![proj login html](https://user-images.githubusercontent.com/61641286/75740660-e8ae2780-5ccd-11ea-83c4-ccf3d6225a96.JPG)
 
+![image](https://user-images.githubusercontent.com/61641286/75741496-61ae7e80-5cd0-11ea-97c9-69bb37708a35.png)
 
 3)	Added routing modules and defined the routes.
  ![proj app routing](https://user-images.githubusercontent.com/61641286/75741069-0d56cf00-5ccf-11ea-9926-bc219696de84.JPG)
