@@ -1,3 +1,47 @@
+Features:
+
+•	Created login and register pages.
+•	Imported angular chatbot and added UI.
+•	Added validation messages to display any input validation errors. Used alert messages to display errors.
+•	Created chat page.
+ 
+Implementation:
+1)	Created angular routing and also created components.
+ 
+2)	Created login & register pages validations.
+ 
+
+
+3)	Added routing modules and defined the routes.
+ 
+
+
+4)	Added styling for the pages.
+ 
+5)	Created a chat dialog flow and added a service module.
+6)	Added styling for the chat.
+ 
+ 
+
+
+ 
+ 
+
+Design:
+1)	Login page will be displayed as default.
+
+ 
+2)	If the user doesn’t have an account, click register to create one.
+
+3)	Login and register validations are done.
+ 
+4)	On creating a account and giving login credentials, it will direct you to knowledgebot page.
+ 
+5)	Messages are passed using send message and will be getting the responsive data.
+ 
+Backend:
+
+
 •	Steps for creating free MongoDB Atlas account
 
 ![image](https://user-images.githubusercontent.com/61641286/75732255-92ce8500-5cb7-11ea-8e20-b75b73e3682e.png)
