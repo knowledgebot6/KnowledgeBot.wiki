@@ -17,7 +17,8 @@ Implementation:
 
 
 3)	Added routing modules and defined the routes.
- 
+ ![proj app routing](https://user-images.githubusercontent.com/61641286/75741069-0d56cf00-5ccf-11ea-9926-bc219696de84.JPG)
+
 
 4)	Added styling for the pages.
 ![proj login css](https://user-images.githubusercontent.com/61641286/75740659-e8ae2780-5ccd-11ea-880d-b27d8830f380.JPG)
