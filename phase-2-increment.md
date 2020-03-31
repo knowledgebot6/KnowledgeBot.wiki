@@ -56,15 +56,20 @@ Knowledge Bot is a chatbot. Chatbot is a software where user communicates with B
 ![image](https://user-images.githubusercontent.com/61641286/77989560-be5b8400-72e4-11ea-8f7d-d2a8c2ae1a4f.png)
 
 •	A mongo dB connection is stablished to store all the values.
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77989720-18f4e000-72e5-11ea-99b6-d6dc58f6c727.png)
+
 •	Create a apikey.js for storing the key value. 
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77989730-1db99400-72e5-11ea-9199-ca47f0708c0c.png)
+
 •	Changed the UI for the login page.
  
+![image](https://user-images.githubusercontent.com/61641286/77989740-2316de80-72e5-11ea-907c-30e6f23c50d5.png)
+
 •	Changed the UI for the register page.
  
-
-
+![image](https://user-images.githubusercontent.com/61641286/77989747-28742900-72e5-11ea-9e8e-cc14e04a1254.png)
 
 ### Design:
 •	Created a home screen to display sign-in and sign-up options.
