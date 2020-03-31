@@ -89,17 +89,23 @@ Knowledge Bot is a chatbot. Chatbot is a software where user communicates with B
  ![image](https://user-images.githubusercontent.com/61641286/77989995-c7992080-72e5-11ea-9e94-537c58384bd0.png)
 
 •	Then the user request-response are displayed using dialogflow.
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77990102-134bca00-72e6-11ea-9b0a-a2b4e25cfc70.png)
+
+
 •	Then the third party api is integrated using webhooks.
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77990110-18a91480-72e6-11ea-91c4-0ae8f7e4f4f2.png)
 
 •	If the request of the user is not clear, then the bot replies with a standard message.
- 
 
+![image](https://user-images.githubusercontent.com/61641286/77990121-1d6dc880-72e6-11ea-89f1-0a010b61a68b.png)
 
 ### References:
 •	https://www.w3schools.com/
+
 •	https://dialogflow.com/
+
 •	https://angular.io/guide/form-validation
 
 
