@@ -24,15 +24,16 @@ Knowledge Bot is a chatbot. Chatbot is a software where user communicates with B
 ### Implementation:
 
 •	Created a backend file for storing the values.
- 
+ ![image](https://user-images.githubusercontent.com/61641286/77989378-41c8a580-72e4-11ea-92e6-f23cbc03bcb2.png)
 
 •	Implemented Dialog flow for chat request and response.
- 
+ ![image](https://user-images.githubusercontent.com/61641286/77989391-4b520d80-72e4-11ea-8696-62e1742de5ab.png)
 •	Created a webhook to integrate the third party api.(Youtube)
- 
 
+![image](https://user-images.githubusercontent.com/61641286/77989398-5311b200-72e4-11ea-8b79-43143250cd8d.png)
 •	Created an index.js file for the implementation of the webhook and also to get http.
  
+![image](https://user-images.githubusercontent.com/61641286/77989410-5b69ed00-72e4-11ea-9fb6-9f5574365dcf.png)
 •	Api calling is done in the index file.
  
 •	Response is given for the links.
