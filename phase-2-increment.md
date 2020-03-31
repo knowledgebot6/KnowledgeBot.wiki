@@ -73,18 +73,26 @@ Knowledge Bot is a chatbot. Chatbot is a software where user communicates with B
 
 ### Design:
 •	Created a home screen to display sign-in and sign-up options.
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77989964-b6501400-72e5-11ea-8b39-3d1f165fe9c6.png)
+
 •	Sign-in page is shown as below for the user details.
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77989975-bc45f500-72e5-11ea-8ef2-150fc3a541e5.png)
+
 •	If the user is not yet registered, the sign-up option is used.
  
+![image](https://user-images.githubusercontent.com/61641286/77989986-c23bd600-72e5-11ea-8cc6-889ebe151a93.png)
+
 •	Then the chatbot is displayed after the signin session once the details are validated.
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77989995-c7992080-72e5-11ea-9e94-537c58384bd0.png)
+
 •	Then the user request-response are displayed using dialogflow.
  
 •	Then the third party api is integrated using webhooks.
  
- 
+
 •	If the request of the user is not clear, then the bot replies with a standard message.
  
 
