@@ -24,25 +24,36 @@ Knowledge Bot is a chatbot. Chatbot is a software where user communicates with B
 ### Implementation:
 
 •	Created a backend file for storing the values.
+
  ![image](https://user-images.githubusercontent.com/61641286/77989378-41c8a580-72e4-11ea-92e6-f23cbc03bcb2.png)
 
 •	Implemented Dialog flow for chat request and response.
+
  ![image](https://user-images.githubusercontent.com/61641286/77989391-4b520d80-72e4-11ea-8696-62e1742de5ab.png)
+
 •	Created a webhook to integrate the third party api.(Youtube)
 
 ![image](https://user-images.githubusercontent.com/61641286/77989398-5311b200-72e4-11ea-8b79-43143250cd8d.png)
+
 •	Created an index.js file for the implementation of the webhook and also to get http.
- 
+
 ![image](https://user-images.githubusercontent.com/61641286/77989410-5b69ed00-72e4-11ea-9fb6-9f5574365dcf.png)
+
 •	Api calling is done in the index file.
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77989532-ad127780-72e4-11ea-8bbd-773bb3378ac4.png)
+
 •	Response is given for the links.
- 
+
+ ![image](https://user-images.githubusercontent.com/61641286/77989539-b3085880-72e4-11ea-9929-efdc4cbabda5.png)
+
 •	A package.json file is created to display the json format of the webhook.
  
-•	A package-lock.json is created for the response back from the dialogflow.
- 
+![image](https://user-images.githubusercontent.com/61641286/77989550-b8fe3980-72e4-11ea-8670-aed790e80cdf.png)
 
+•	A package-lock.json is created for the response back from the dialogflow.
+
+![image](https://user-images.githubusercontent.com/61641286/77989560-be5b8400-72e4-11ea-8f7d-d2a8c2ae1a4f.png)
 
 •	A mongo dB connection is stablished to store all the values.
  
