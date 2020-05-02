@@ -178,14 +178,19 @@ In the previous phase we integrated webhook and a third party api was added(YouT
 ### OUTPUT LINKS:
 
 https://github.com/knowledgebot6/KnowledgeBot
+
 https://github.com/vennelakovuru/videoWebhook
+
 https://github.com/knowledgebot6/KnowledgeBot/wiki
 
 ### REFERENCES:
 
 https://dialogflow.com/
+
 https://www.w3schools.com/
+
 https://dashboard.heroku.com/apps
+
 https://console.developers.google.com/apis/library?project=knowledgebot-fifimp
 
           
