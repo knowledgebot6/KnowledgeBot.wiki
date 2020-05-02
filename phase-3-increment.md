@@ -78,6 +78,33 @@ iii.	Phase-3:
 
 ### UML DIAGRAMS:
 
+### COMPONENTS:
+
+Components used for the integration of the chat flow and APIS.
+
+### 1.	Dialogflow:
+
+We have used Dialogflow to train our bot. Dialogflow is user-friendly and intuitive. It uses natural language processing to match the intents.
+Used below things to train our bot,
+1. agent [ Name of our app - KnowledgeBot ]
+Agents are described as NLU (Natural Language Understanding) modules. These are included in your application and transforms user requests into actionable data.
+
+### 2. intent [ conversation starter ]
+
+Whenever the user asks a question, it will try to match in corresponding Intent. We have added different intents like video-intent, category, type , level etc. to train as per our requirement.
+
+### 3. fulfilment [ Custom code ]
+
+Dialogflow backed by Google hence it works on cloud functions. When you need to add some custom code, you can do it under the fulfillment tab. 
+Here we added a webhook  to use the external api like YouTube api and custom search api to answer the queries the user poses.
+
+### 2.	Webhook:
+
+### 3.	Heroku:
+
+### 4.	kommunicate:
+
+
   
 ### FEATURES:
 
