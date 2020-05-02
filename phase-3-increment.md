@@ -43,6 +43,7 @@ KnowledgeBot is basically designed for making it easy to find all the required d
 ### Phases:
 
 i.	Phase-1:
+
 	Created sign-in and sign-up pages to access the KnowledgeBot.
 
 	Imported an angular chatbot.
